@@ -1,0 +1,116 @@
+.gitignore
+  h_658105ffebc9a0 1-43
+.python-version
+  h_658105ffebc9a0 1
+README.md
+  h_658105ffebc9a0 1-143
+docs/experiments.md
+  h_658105ffebc9a0 1-88
+docs/input-format.md
+  h_658105ffebc9a0 1-57
+docs/reproducibility.md
+  h_658105ffebc9a0 1-148
+pyproject.toml
+  h_658105ffebc9a0 1-31
+requirements.txt
+  h_658105ffebc9a0 1-2
+scripts/confirm_v2.py
+  h_658105ffebc9a0 1-154
+scripts/controlled_v2.py
+  h_658105ffebc9a0 1-104
+scripts/model_comparison.py
+  h_658105ffebc9a0 1-348
+scripts/semantic_tools.py
+  h_658105ffebc9a0 1-149
+scripts/shapelet_tools.py
+  h_658105ffebc9a0 1-114
+scripts/temporal_blocks.py
+  h_658105ffebc9a0 1-379
+scripts/train_evaluate.py
+  h_658105ffebc9a0 1-99
+scripts/train_evaluate_v2.py
+  h_658105ffebc9a0 1-134
+src/mcp_journeys/__init__.py
+  h_658105ffebc9a0 1
+src/mcp_journeys/comparison_features.py
+  h_658105ffebc9a0 1-122
+src/mcp_journeys/comparison_models.py
+  h_658105ffebc9a0 1-657
+src/mcp_journeys/confirmation.py
+  h_658105ffebc9a0 1-415
+src/mcp_journeys/controlled.py
+  h_658105ffebc9a0 1-318
+src/mcp_journeys/evaluation.py
+  h_658105ffebc9a0 1-291
+src/mcp_journeys/features.py
+  h_658105ffebc9a0 1-44
+src/mcp_journeys/matrix_profile.py
+  h_658105ffebc9a0 1-74
+src/mcp_journeys/semantic_experiment.py
+  h_658105ffebc9a0 1-333
+src/mcp_journeys/semantic_features.py
+  h_658105ffebc9a0 1-270
+src/mcp_journeys/shapelet_experiment.py
+  h_658105ffebc9a0 1-574
+src/mcp_journeys/shapelets.py
+  h_658105ffebc9a0 1-195
+src/mcp_journeys/temporal_blocks.py
+  h_658105ffebc9a0 1-398
+src/mcp_journeys/transitions.py
+  h_658105ffebc9a0 1-227
+src/mcp_journeys/v2.py
+  h_658105ffebc9a0 1-415
+tests/test_comparison_features.py
+  h_658105ffebc9a0 1-352
+tests/test_comparison_models.py
+  h_658105ffebc9a0 1-406
+tests/test_confirmation.py
+  h_658105ffebc9a0 1-374
+tests/test_confirmation_cli.py
+  h_658105ffebc9a0 1-193
+tests/test_controlled.py
+  h_658105ffebc9a0 1-287
+tests/test_controlled_cli.py
+  h_658105ffebc9a0 1-154
+tests/test_evaluation.py
+  h_658105ffebc9a0 1-251
+tests/test_matrix_profile.py
+  h_658105ffebc9a0 1-104
+tests/test_model_comparison_cli.py
+  h_658105ffebc9a0 1-287
+tests/test_semantic_experiment.py
+  h_658105ffebc9a0 1-399
+tests/test_semantic_features.py
+  h_658105ffebc9a0 1-434
+tests/test_semantic_tools_cli.py
+  h_658105ffebc9a0 1-168
+tests/test_shapelet_experiment.py
+  h_658105ffebc9a0 1-421
+tests/test_shapelet_tools_cli.py
+  h_658105ffebc9a0 1-214
+tests/test_shapelets.py
+  h_658105ffebc9a0 1-574
+tests/test_temporal_blocks.py
+  h_658105ffebc9a0 1-576
+tests/test_temporal_blocks_cli.py
+  h_658105ffebc9a0 1-309
+tests/test_transitions.py
+  h_658105ffebc9a0 1-265
+tests/test_v2.py
+  h_658105ffebc9a0 1-161
+tests/test_v2_cli.py
+  h_658105ffebc9a0 1-193
+uv.lock
+  h_658105ffebc9a0 1-322
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0191511bb6a025880a02b236c326dfc727cc12b6",
+  "prompts": {},
+  "humans": {
+    "h_658105ffebc9a0": {
+      "author": "Emanuel Valente <emanuel.valente@ifood.com.br>"
+    }
+  }
+}
