@@ -1,0 +1,2 @@
+# Legacy pilot dependency only. Modeling uses pyproject.toml and uv.lock.
+PyYAML==6.0.3
